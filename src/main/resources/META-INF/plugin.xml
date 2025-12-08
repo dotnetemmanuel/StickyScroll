@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<idea-plugin>
+    <id>com.github.stickyscroll.sticky-project-header</id>
+    <name>Sticky Project Header</name>
+    <vendor>StickyScroll</vendor>
+    <description><![CDATA[
+    Adds a sticky header to the Project Tool Window that shows the currently visible folder name.
+    ]]></description>
+    <idea-version since-build="232"/>
+    <depends>com.intellij.modules.platform</depends>
+    <extensions defaultExtensionNs="com.intellij">
+        <postStartupActivity implementation="com.github.stickyscroll.StickyHeaderStartupActivity"/>
+    </extensions>
+    <actions>
+        <action id="StickyScroll.ToggleStickyHeader" class="com.github.stickyscroll.ToggleStickyHeaderAction" text="Toggle Sticky Project Header">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
