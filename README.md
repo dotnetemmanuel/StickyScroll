@@ -1,4 +1,4 @@
-﻿# Sticky Project Header
+﻿# StickyScroll
 
 A JetBrains IDE plugin that adds a sticky header to the Project Tool Window, showing the current folder name as you scroll through the project tree.
 
@@ -38,14 +38,14 @@ Then restart your IDE.
 
 Once installed, the sticky header will automatically appear at the top of your Project Tool Window.
 
-### How to Use:
+### How to Use
 
 1. Open the **Project** tool window (Alt+1 on Windows/Linux, Cmd+1 on macOS)
 2. The sticky header appears at the top showing the current folder
 3. **Scroll** through the project tree - the header updates to show the topmost visible folder
 4. **Toggle** the feature: **Tools → Toggle Sticky Project Header**
 
-### What the Header Shows:
+### What the Header Shows
 
 - **Folder name** when a directory is at the top
 - **Parent folder name** when a file is at the top
@@ -53,23 +53,26 @@ Once installed, the sticky header will automatically appear at the top of your P
 
 ## Building from Source
 
-If you want to build the plugin yourself:
+### Prerequisites
+
+- JDK 17 or higher
+
+### Build Commands
 
 ```bash
-# On Windows (Git Bash)
-cd /d/GitHub/StickyScroll
-export JAVA_HOME="/d/GitHub/StickyScroll/java/jdk-17.0.2"
-./gradlew buildPlugin
+# Set JAVA_HOME (adjust path to your JDK installation)
+export JAVA_HOME=/c/Users/emman/.jdks/ms-21.0.9
+export PATH=$JAVA_HOME/bin:$PATH
 
-# On macOS/Linux
-./gradlew buildPlugin
+# Build the plugin
+./gradlew clean buildPlugin
+
+# The built plugin will be at:
+# - build/distributions/StickyScroll-1.0.0.zip ← Use this for installation
+# - build/libs/StickyScroll-1.0.0.jar
 ```
 
-The plugin ZIP file will be created at: `build/distributions/StickyScroll-1.0.0.zip`
-
-## Development
-
-To test the plugin in a sandbox IDE:
+### Test in IDE Sandbox
 
 ```bash
 ./gradlew runIde
@@ -97,7 +100,7 @@ The plugin stores its enabled/disabled state per project in the IDE's properties
 
 **Q: How do I uninstall?**
 - Go to Settings → Plugins → Installed
-- Find "Sticky Project Header"
+- Find "StickyScroll"
 - Click the gear icon → Uninstall
 - Restart your IDE
 

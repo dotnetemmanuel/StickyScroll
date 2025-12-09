@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <idea-plugin>
     <id>com.github.stickyscroll.sticky-project-header</id>
-    <name>Sticky Project Header</name>
+    <name>StickyScroll</name>
     <vendor>StickyScroll</vendor>
     <description><![CDATA[
     Adds a sticky header to the Project Tool Window that shows the currently visible folder name.

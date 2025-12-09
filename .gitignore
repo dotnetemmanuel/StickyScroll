@@ -46,3 +46,6 @@ bin/
 .DS_Store
 
 java/
+
+ide-run.log
+
