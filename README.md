@@ -2,6 +2,8 @@
 
 A JetBrains IDE plugin that adds a sticky header to the Project Tool Window, showing the current folder name as you scroll through the project tree.
 
+<img width="691" height="417" alt="image psd" src="https://github.com/user-attachments/assets/1c518d40-5fef-4398-b2e9-d8caa6b99802" />
+
 ## Features
 
 - **Sticky Folder Header**: Displays the name of the currently visible folder at the top of the Project tree
@@ -50,59 +52,6 @@ Once installed, the sticky header will automatically appear at the top of your P
 - **Folder name** when a directory is at the top
 - **Parent folder name** when a file is at the top
 - **"Project"** when at the root level
-
-## Building from Source
-
-### Prerequisites
-
-- JDK 17 or higher
-
-### Build Commands
-
-```bash
-# Set JAVA_HOME (adjust path to your JDK installation)
-export JAVA_HOME=/c/Users/emman/.jdks/ms-21.0.9
-export PATH=$JAVA_HOME/bin:$PATH
-
-# Build the plugin
-./gradlew clean buildPlugin
-
-# The built plugin will be at:
-# - build/distributions/StickyScroll-1.0.0.zip ← Use this for installation
-# - build/libs/StickyScroll-1.0.0.jar
-```
-
-### Test in IDE Sandbox
-
-```bash
-./gradlew runIde
-```
-
-## Requirements
-
-- **JetBrains IDE**: Version 2023.2 (232) or later
-- **Compatible with**: IntelliJ IDEA, WebStorm, PyCharm, PhpStorm, RubyMine, GoLand, CLion, Rider, Android Studio, and all other IntelliJ Platform-based IDEs
-
-## Configuration
-
-The plugin stores its enabled/disabled state per project in the IDE's properties component. The setting persists across IDE restarts.
-
-## Troubleshooting
-
-**Q: The sticky header doesn't appear**
-- Make sure the plugin is enabled in Settings → Plugins
-- Try toggling it via Tools → Toggle Sticky Project Header
-- Restart your IDE
-
-**Q: The header shows "Project" all the time**
-- This is normal at the root level or when no specific folder is visible
-- Try scrolling down into nested folders
-
-**Q: How do I uninstall?**
-- Go to Settings → Plugins → Installed
-- Find "StickyScroll"
-- Click the gear icon → Uninstall
-- Restart your IDE
 
 ## License
 
